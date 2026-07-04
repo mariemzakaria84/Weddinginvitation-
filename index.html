@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wedding Invitation</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@500&display=swap" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+  
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/intro.css">
+    <link rel="stylesheet" href="css/invitation.css">
+    <link rel="stylesheet" href="css/countdown.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/location.css">
+
+</head>
+
+<body>
+<audio id="bgMusic" loop>
+    <source src="assets/music.mp3" type="audio/mpeg">
+</audio>
+
+    <!-- Intro Section -->
+<section id="intro">
+
+    <img src="assets/background.jpg" class="background">
+
+    <img src="assets/groom.png" class="groom">
+
+    <img src="assets/bride.png" class="bride">
+
+    <div id="sparkles"></div>
+   <h2 id="introTitle">
+    WEDDING
+    <span>INVITATION</span>
+</h2>
+
+</section>
+<section id="welcome">
+
+    <div class="monogram">
+        <img src="assets/noon.png" id="noon">
+        <img src="assets/meem.png" id="meem">
+    </div>
+
+<div id="photoSection">
+
+    <img src="assets/couple.jpg" id="couple">
+
+    <div id="shine"></div>
+
+    <img src="assets/text.png" id="quoteText">
+    
+    <div id="textShine"></div>
+
+    <div id="scrollHint">
+
+        <span></span>
+
+    </div>
+
+</div>
+        
+</section>
+
+<section id="invitationSection">
+
+    <div class="inviteContainer">
+
+        <img src="assets/text1.png" id="inviteQuote">
+
+        <div id="inviteShine"></div>
+
+        <p class="inviteSmall">
+            بكل حب...
+        </p>
+
+       <h2 class="inviteTitle">ندعوكم لحضور حفل زفاف</h2>
+
+        <div id="coupleNames">
+
+            <img src="assets/nada.png" id="nada">
+
+            <img src="assets/heart.png" id="heart">
+
+            <img src="assets/mahmoud.png" id="mahmoud">
+
+        </div>
+        <div id="inviteScrollHint">
+    <span></span>
+</div>
+
+    </div>
+
+</section>
+  <!--  سيكشن
+<section id="dateSection">
+
+ التاريخ القديم
+  
+  <div class="dateContainer">
+
+        <p class="saveText">SAVE THE DATE</p>
+
+        <h1 id="dayNumber">14</h1>
+
+        <h2 id="monthName">JULY</h2>
+
+        <h3 id="yearNumber">2026</h3>
+
+        <div id="dateScrollHint">
+            <span></span>
+        </div>
+
+    </div>
+    </section>
+    -->
+<!--سيكشن التاريخ الدايرة القديم
+   <section id="dateSection">
+
+    <div id="revealWrapper">
+
+        <p id="tapText">Tap</p>
+
+        <div id="circle">
+
+            <div id="leftCircle"></div>
+
+            <div id="rightCircle"></div>
+
+        </div>
+
+    </div>
+
+    <div id="dateContent">
+
+        <h2>14</h2>
+
+        <h3>JULY</h3>
+
+        <h4>2026</h4>
+
+    </div>
+
+</section>
+-->
+<section id="dateSection">
+
+    <div id="revealCircle">
+      
+      <div id="flash"></div>
+
+        <svg id="seal" width="220" height="220" viewBox="0 0 220 220">
+          
+
+            <defs>
+
+
+                <clipPath id="leftClip">
+                    <rect id="leftMask" x="0" y="0" width="110" height="220"/>
+                </clipPath>
+
+                <clipPath id="rightClip">
+                    <rect id="rightMask" x="110" y="0" width="110" height="220"/>
+                </clipPath>
+
+            </defs>
+
+
+            <g id="leftHalf" clip-path="url(#leftClip)">
+                <circle
+    id="frame"
+    cx="110"
+    cy="110"
+    r="90"
+                        fill="#ffffff"
+                        stroke="#d4af37"
+                        stroke-width="2"/>
+                                    <g id="dots"
+   fill="#d4af37"
+   transform="translate(110 110) scale(0.92) translate(-110 -110)">
+
+    <circle cx="110" cy="18" r="2"/>
+    <circle cx="156" cy="30" r="2"/>
+    <circle cx="190" cy="64" r="2"/>
+    <circle cx="202" cy="110" r="2"/>
+    <circle cx="190" cy="156" r="2"/>
+    <circle cx="156" cy="190" r="2"/>
+    <circle cx="110" cy="202" r="2"/>
+    <circle cx="64" cy="190" r="2"/>
+    <circle cx="30" cy="156" r="2"/>
+    <circle cx="18" cy="110" r="2"/>
+    <circle cx="30" cy="64" r="2"/>
+    <circle cx="64" cy="30" r="2"/>
+
+</g>
+            </g>
+
+            <g id="rightHalf" clip-path="url(#rightClip)">
+                <circle cx="110" cy="110" r="90"
+                        fill="#ffffff"
+                        stroke="#d4af37"
+                        stroke-width="2"/>
+            </g>
+            
+            <g id="dots"
+   fill="#d4af37"
+   transform="translate(110 110) scale(0.92) translate(-110 -110)">
+
+    <circle cx="110" cy="18" r="2"/>
+    <circle cx="156" cy="30" r="2"/>
+    <circle cx="190" cy="64" r="2"/>
+    <circle cx="202" cy="110" r="2"/>
+    <circle cx="190" cy="156" r="2"/>
+    <circle cx="156" cy="190" r="2"/>
+    <circle cx="110" cy="202" r="2"/>
+    <circle cx="64" cy="190" r="2"/>
+    <circle cx="30" cy="156" r="2"/>
+    <circle cx="18" cy="110" r="2"/>
+    <circle cx="30" cy="64" r="2"/>
+    <circle cx="64" cy="30" r="2"/>
+
+</g>
+
+        </svg>
+
+        <div id="tapText">Open</div>
+
+    </div>
+
+    <div id="dateContent">
+
+        <h2>14</h2>
+
+        <h3>JULY</h3>
+
+        <h4>2026</h4>
+            </div>
+
+
+    <p id="nextSectionText">
+    Countdown
+</p>
+
+<div id="dateScrollHint">
+    <span></span>
+</div>
+
+</section>
+<section id="countdownSection">
+
+    <div class="countContainer">
+
+        <div class="countCircle" id="dayCircle">
+            <span id="days">00</span>
+            <small>DAYS</small>
+        </div>
+
+        <div class="countCircle" id="hourCircle">
+            <span id="hours">00</span>
+            <small>HOURS</small>
+        </div>
+
+        <div class="countCircle" id="minuteCircle">
+            <span id="minutes">00</span>
+            <small>MINUTES</small>
+        </div>
+
+        <div class="countCircle" id="secondCircle">
+            <span id="seconds">00</span>
+            <small>SECONDS</small>
+        </div>
+
+<div id="countdownScrollHint">
+    <span></span>
+</div>
+    </div>
+
+</section>
+
+<section id="locationSection">
+
+    <div class="locationCard">
+
+        <h2 class="locationTitle">
+            Location
+        </h2>
+
+        <p class="locationSmall">
+            Join us at
+        </p>
+
+       <h3 class="hallName">
+    Masaya Hall
+</h3>
+
+<p class="locationPlace">
+     Hehya, Al Sharqia
+</p>
+<div class="mapWrapper">
+
+    <a
+        href="https://maps.app.goo.gl/5RwtT8wSAeiYXejw9"
+        target="_blank"
+        class="mapLink">
+
+        <img
+            src="assets/map-pin.png"
+            id="mapPin"
+            alt="Location">
+
+    </a>
+
+    <p class="mapText">
+        View Location
+    </p>
+
+</div>
+
+    </div>
+
+<div class="farewell">
+
+    <p>
+        Our joy will be complete
+        with your presence.
+    </p>
+
+   
+
+</div>
+
+</section>
+
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+    <script src="js/intro.js"></script>
+    <script src="js/invitation.js"></script>
+    <script src="js/countdown.js"></script>
+    <script src="js/location.js"></script>
+
+</body>
+</html>
